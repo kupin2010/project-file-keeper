@@ -1,0 +1,29 @@
+@import "@fontsource-variable/noto-sans-sc/wght.css";
+
+/* Bundled Noto Sans SC variable font covers weights 100-900 without target-PC fonts. */
+:root {
+  font-family: "Noto Sans SC Variable", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+}
+
+.topbar h1,
+.welcome-row h2,
+.storage-figure strong,
+.modal-head h2,
+.project-title h1,
+.project-drop-overlay strong,
+.global-drop-overlay strong,
+.timeline-head h2 {
+  font-family: "Noto Sans SC Variable", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+}
+
+.topbar h1,
+.modal-head h2,
+.project-title h1,
+.timeline-head h2 {
+  font-weight: 700;
+}
+
+.welcome-row h2 {
+  font-weight: 700;
+  letter-spacing: -.015em;
+}

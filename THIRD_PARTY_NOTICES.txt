@@ -1,0 +1,30 @@
+项目文件管家（Project File Keeper）第三方软件声明
+================================================
+
+本项目整体源码采用 MIT License，完整条款见根目录 LICENSE。
+下列第三方组件仍分别适用其自身许可证。安装包也包含本声明及 licenses 目录。
+
+React 19.3.1、React DOM 19.3.1、Scheduler 0.28.0
+许可：MIT License
+版权：Copyright (c) Meta Platforms, Inc. and affiliates.
+许可全文：licenses/React-MIT.txt
+
+Lucide React 0.544.0
+许可：ISC License；部分源自 Feather 的代码适用 MIT License。
+版权归 Cole Bemis、Feather、Lucide Contributors 等，以许可全文为准。
+许可全文：licenses/Lucide-ISC.txt
+
+Noto Sans SC Variable 字体
+分发包：@fontsource-variable/noto-sans-sc 6.0.1
+许可：SIL Open Font License 1.1
+字体版权及保留字体名称以许可全文为准。项目按依赖包提供的 WOFF2 字体资源原样打包，不修改字形。
+许可全文：licenses/Noto-Sans-SC-OFL-1.1.txt
+字体项目：https://github.com/notofonts/noto-cjk
+
+Electron 45.8.3 及 Chromium
+Electron 许可：MIT License，全文见 licenses/Electron-MIT.txt。
+Electron 和 Chromium 的完整许可证文件由 Electron/electron-builder 随分发版保留为
+LICENSE.electron.txt 和 LICENSES.chromium.html。
+
+构建工具 Vite 和 Rolldown 的运行时辅助代码如被并入构建产物，其许可全文见
+licenses/Vite-LICENSE.md 和 licenses/Rolldown-MIT.txt。
